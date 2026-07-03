@@ -20,7 +20,7 @@ interface AppContextType {
     logout: () => void;
 }
 
-// INGA DHAAN MAATHIYIRUKOM BRO: Vercel variable edukalana direct-ah Render Cloud Link dynamic-ah eduthukum!
+// LIVE PRODUCTION RENDER BACKEND FALLBACK DIRECT TRIGGER - INDHA VATTI PERFECT-AH SYNC AAYIDUM BRO!
 const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "https://seo-ranking-website.onrender.com";
 
 const AppContext = createContext<AppContextType | undefined>(undefined);
