@@ -6,6 +6,8 @@ import authRouter from "./routes/authRoutes.js";
 import rankRouter from "./routes/rankRoutes.js";
 import analysisRouter from "./routes/analysisRoutes.js";
 import { startRankTrackingCron } from "./cron/rankTrackingCron.js";
+import 'dotenv/config'; 
+// (Oruவேளை commonJS na: require('dotenv').config() )
 
 connectDB();
 
