@@ -20,7 +20,8 @@ interface AppContextType {
     logout: () => void;
 }
 
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "http://localhost:5000";
+// INGA DHAAN MAATHIYIRUKOM BRO: Vercel variable edukalana direct-ah Render Cloud Link dynamic-ah eduthukum!
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "https://seo-ranking-website.onrender.com";
 
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
