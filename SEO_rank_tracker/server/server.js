@@ -11,7 +11,14 @@ connectDB();
 
 const app = express();
 
-app.use(cors());
+// 1. CHINNA CHANGE INGA DHAAN: CORS settings-ah open pannunga
+app.use(
+  cors({
+    origin: "*", // Vercel frontend-la irundhu varra login request-ah block pannama iruka
+    credentials: true,
+  })
+);
+
 app.use(express.json());
 
 app.get("/", (req, res) => res.send("Server is running"));
