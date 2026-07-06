@@ -9,7 +9,7 @@ import { startRankTrackingCron } from "./cron/rankTrackingCron.js";
 
 const app = express();
 
-// 1. CORS CONFIGURATION (Explicit safe headers added bro)
+// 1. CORS CONFIGURATION
 app.use(
   cors({
     origin: "*", 
@@ -21,20 +21,7 @@ app.use(
 
 app.use(express.json());
 
-// 2. HARD-CONFIGURED FALLBACKS (Database and JWT Token Secret)
-// Oruvela process.env missed-na kooda, bypass panni crash aagama thadukum bro!
-
-// Database connection string fallback
-if (!process.env.MONGO_URI) {
-  process.env.MONGO_URI = "mongodb+srv://abdullahaasif1928:Aasifmongodb123@cluster0.p76yv.mongodb.net/seo-ranking";
-}
-
-// 🔥 Real culprit error fix: JWT Secret explicit injection fallback 🔥
-if (!process.env.JWT_SECRET) {
-  process.env.JWT_SECRET = "super_secret_token_key_123_rank_pilot";
-}
-
-// Env variables clear aanadhuku apram DB connect பண்ணுறோம் bro
+// 2. ORIGINAL DATABASE CONNECTION INITIALIZATION
 connectDB();
 
 // Routes

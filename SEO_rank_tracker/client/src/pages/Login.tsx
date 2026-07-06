@@ -42,7 +42,7 @@ export default function Login({ state }: { state: string }) {
                 <div className="text-center mb-8">
                     <Link to="/" className="flex items-center justify-center gap-2 group mb-10">
                         <ChartNoAxesColumnIcon />
-                        <span className="text-xl tracking-tight text-foreground">Rank Pilot</span>
+                        <span className="text-xl tracking-tight text-foreground">Aasif Pilot</span>
                     </Link>
                 </div>
 
